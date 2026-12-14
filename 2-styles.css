@@ -1,0 +1,50 @@
+/* قوانين الكيمياء التحليلية — ورقة أنماط واحدة، بدون أي مكتبات. */
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;padding:14px 10px 26px;background:#eef1f5;font-family:system-ui,Tahoma,sans-serif;color:#17293b}
+.hc-root{max-width:820px;margin:0 auto;font-family:system-ui,Tahoma,sans-serif;color:#f9eccd;background:linear-gradient(162deg,#132b54,#08162d 82%);border:1px solid #9c7e43;border-radius:18px;box-shadow:0 9px 24px #0d1c3f2b;overflow:hidden}
+.hc-hero{padding:16px 17px;border-bottom:1px solid #ac894858;background:radial-gradient(ellipse at 14% 5%,#2554758f,transparent 66%)}
+.hc-hero h1{font-size:clamp(19px,4vw,31px);margin:4px 0;line-height:1.32;color:#fee4a2;font-weight:800}
+.hc-hero p{font-size:13px;color:#ead9aa;margin:8px 0 0;line-height:1.55}
+.hc-kicker{font-size:11px;font-weight:750;color:#efc974}
+.hc-body{padding:12px}
+.hc-quick,.hc-selector{display:grid;gap:4px;font-size:12px;font-weight:700;color:#ffebbd;margin-bottom:9px}
+.hc-quick input,.hc-selector select,.hc-input input{width:100%;min-width:0;border:1px solid #a78b55;border-radius:7px;background:#fff6e2;color:#1c2633;padding:7px 9px;font:500 16px/1.3 system-ui,sans-serif;min-height:40px}
+.hc-groups{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}
+.hc-groups button{min-height:37px;padding:5px 7px;border:1px solid #826c47;border-radius:7px;background:#172c48;color:#ffe8b2;font:650 11px/1.2 system-ui,sans-serif;cursor:pointer}
+.hc-groups button[aria-pressed=true]{background:#dcbe77;border-color:#f7d891;color:#231910}
+.hc-selector select{font-size:14px;font-weight:700}
+.hc-card{padding:11px;background:#f8efd8;color:#17293b;border:1px solid #d2b169;border-radius:12px}
+.hc-cardhead{display:flex;justify-content:space-between;align-items:center;gap:7px;margin-bottom:8px}
+.hc-cardhead h2{font-size:18px;line-height:1.25;margin:0 0 2px;color:#183155}
+.hc-cardhead div>span{font:650 10px/1.45 ui-monospace,monospace;color:#526253;letter-spacing:.03em}
+.hc-formula{border:1px solid #99ad85;border-radius:7px;background:#d0dfc3;color:#183b2f;white-space:pre-wrap;overflow-wrap:anywhere;font:750 14px/1.45 ui-monospace,monospace;padding:8px;box-shadow:inset 0 2px 5px #25898115}
+.hc-example{background:#fff9ed;border:1px solid #ded0ae;border-radius:7px;margin-top:7px;padding:7px;line-height:1.5;font-size:11px}
+.hc-example>div{font:650 12px/1.5 ui-monospace,monospace;overflow-wrap:anywhere;color:#233e52}
+.hc-example bdi{color:#455c55}
+.hc-note,.hc-edit>p{font-size:11px;line-height:1.6;margin:7px 0;color:#415346}
+.hc-edit{border-top:1px solid #d4c4a2;margin-top:7px;padding-top:7px}
+.hc-edit h3{font-size:14px;margin:0;color:#183155}
+.hc-edit>p{margin:2px 0 6px}
+.hc-inputgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.hc-input{display:flex;flex-direction:column;justify-content:end;gap:3px;min-width:0;font-size:10px;line-height:1.35}
+.hc-input bdi{font:750 11px/1.25 ui-monospace,monospace;margin-inline-end:3px;color:#173f55}
+.hc-input input{min-height:38px;border-color:#bdae8e;font:650 15px/1.2 ui-monospace,monospace}
+.hc-actions{display:grid;grid-template-columns:1.2fr 1fr;gap:5px;margin-top:8px}
+.hc-actions button{border:1px solid #a38343;background:#e8c979;color:#1c261b;border-radius:7px;padding:5px;min-height:40px;font:700 12px/1.25 system-ui,sans-serif;cursor:pointer}
+.hc-actions .hc-reset{background:#fff7e4;color:#243955}
+.hc-calc span{font-size:17px;margin-inline-start:3px}
+.hc-result{min-height:42px;display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:7px;background:#d0dfc3;color:#193d2d;border-radius:7px;padding:6px 8px;font-size:11px;font-weight:650}
+.hc-result strong{font:750 17px/1.2 ui-monospace,monospace}
+.hc-error{color:#8b251a}
+.hc-refs{color:#f5e5b6;font-size:12px;line-height:1.6;margin-top:9px;padding:7px 5px}
+.hc-refs summary{cursor:pointer;font-weight:700}
+.hc-refs a{color:#f5d789;text-decoration:underline}
+.hc-empty{font-size:14px;color:#f9eccd}
+.hc-noscript{color:#f9eccd;padding:16px;font-size:14px}
+.hc-root :focus-visible{outline:2px solid #228779;outline-offset:2px}
+.hc-root [hidden]{display:none!important}
+.page-foot{max-width:820px;margin:12px auto 0;font-size:11px;line-height:1.6;color:#4a5a6d;text-align:center}
+.page-foot a{color:#26527f}
+@media(max-width:360px){.hc-hero{padding:11px}.hc-body{padding:8px}.hc-card{padding:8px}.hc-formula{font-size:12px}}
+@media(min-width:700px){.hc-body{padding:16px}.hc-card{padding:15px}}
